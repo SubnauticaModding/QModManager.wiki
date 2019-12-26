@@ -23,8 +23,9 @@ Most mods won't be using PrePatch and PostPatch, so you should only need to cons
 
 ### How do I set up `[QModPrePatch]` and `[QModPostPatch]`?
 To prevent mod authors from using this new feature without thinking about whether they _should_ use it first, a few hoops were added to match sure it is impossible to simple copy & paste some code and have it working.  
-Unlike the simple `[QModPatch]`, these attributes require a mandatory string parameter labeled "secretPasword".  
-**`[QModPrePatch]` and `[QModPostPatch]` will require different passwords** and these passwords **will be unique to your mod**.  
-So you won't be able to copy & paste these attributes off of some other mod.
+Unlike the simple `[QModPatch]`, these attributes require a mandatory string parameter labeled as "secretPassword".  
+**`[QModPrePatch]` and `[QModPostPatch]` will require different passwords** and **these passwords will be unique to your mod**.  
+So you won't be able to copy & paste these attributes off of some other mod and have them work.
 
+This is _only_ mean to ensure that anyone looking to use this feature has actually read the documentation first before releasing.
 **WiP**
