@@ -9,13 +9,16 @@ The custom attributes can be found under the `QModManager.API.ModLoading` namesp
 
 See this example
 ```CS
+// Include this namespace to simplify the code below
 using QModManager.API.ModLoading;
 
 namespace MyMod
 {
+    // Your main patching class must have the QModCore attribute
     [QModCore]
     public static class MyInitializerClass
     {
+        // Your patching method must have the QModPatch attribute
         [QModPatch]
         public static void MyInitializationMethod()
         {
