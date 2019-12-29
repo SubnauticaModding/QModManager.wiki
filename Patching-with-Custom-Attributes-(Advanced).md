@@ -22,10 +22,7 @@ This order is fixed once mods are sorted. So remember, all PrePatch and PostPatc
 Most mods won't be using PrePatch and PostPatch, so you should only need to consider load order relative to other mod libraries.
 
 ### How do I set up `[QModPrePatch]` and `[QModPostPatch]`?
-To prevent mod authors from using this new feature without thinking about whether they _should_ use it first, a few hoops were added to match sure it is impossible to simple copy & paste some code and have it working.  
-Unlike the simple `[QModPatch]`, these attributes require a mandatory string parameter labeled as "secretPassword".  
-**`[QModPrePatch]` and `[QModPostPatch]` will require different passwords** and **these passwords will be unique to your mod**.  
-So you won't be able to copy & paste these attributes off of some other mod and have them work.
+Just like the `[QModPatch]` attribute, there are two more attributes that you can use `[QModPrePatch]` and `[QModPostPatch]`to decorate any methods inside the class you decorated with `[QModCore]`.  
+> **This cannot be done from the mod.json file.**
 
-This is _only_ mean to ensure that anyone looking to use this feature has actually read the documentation first before releasing.
-**WiP**
+This new feature _only_ available via these custom attributes.
