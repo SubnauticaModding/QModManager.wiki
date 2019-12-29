@@ -53,7 +53,7 @@ namespace MyMod
         }
 
         // Your patching method must have the QModPatch attribute
-        [QModPatch]
+        [QModPostPatch]
         public static void MyPostInitializationMethod()
         {
             // Add any cleanup or priority patching code here
@@ -62,3 +62,6 @@ namespace MyMod
     }
 }
 ```
+
+Remember: you are allowed only **one (1)** patch method of each type.  
+So only one PrePatch, Patch, and PostPatch method.
