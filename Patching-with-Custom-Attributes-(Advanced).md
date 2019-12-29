@@ -26,3 +26,39 @@ Just like the `[QModPatch]` attribute, there are two more attributes that you ca
 > **This cannot be done from the mod.json file.**
 
 This new feature _only_ available via these custom attributes.
+
+See this example
+```CS
+// Include this namespace to simplify the code below
+using QModManager.API.ModLoading;
+
+namespace MyMod
+{
+    // Your main patching class must have the QModCore attribute
+    [QModCore]
+    public static class MyInitializerClass
+    {
+        // Your patching method must have the QModPatch attribute
+        [QModPrePatch]
+        public static void MyPreInitializationMethod()
+        {
+            // Add any setup or precondition checks here
+        }
+
+        // Your patching method must have the QModPatch attribute
+        [QModPatch]
+        public static void MyMainInitializationMethod()
+        {
+            // Add your main patching code here
+        }
+
+        // Your patching method must have the QModPatch attribute
+        [QModPatch]
+        public static void MyPostInitializationMethod()
+        {
+            // Add any cleanup or priority patching code here
+            // Use this only as a last resort if you need it to resolve cross-mod features or conflicts
+        }
+    }
+}
+```
