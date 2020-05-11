@@ -14,11 +14,11 @@ using QModManager.API.ModLoading;
 
 namespace MyMod
 {
-    // Your main patching class must have the QModCore attribute
+    // Your main patching class must have the QModCore attribute (and must be public)
     [QModCore]
     public static class MyInitializerClass
     {
-        // Your patching method must have the QModPatch attribute
+        // Your patching method must have the QModPatch attribute (and must be public)
         [QModPatch]
         public static void MyInitializationMethod()
         {
