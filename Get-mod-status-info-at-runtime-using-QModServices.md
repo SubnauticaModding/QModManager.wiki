@@ -37,12 +37,12 @@ bool ModPresent(string id);
 ```
 
 You can invoke these via the singleton property `Main` on `QModServices`.  
-Exmaple
+Example
 ```CS
 using QModManager.API;
 
 ....
 
-var allMods = QModServices.Main.GetAllMods;
+var allMods = QModServices.Main.GetAllMods();
 ```
 
