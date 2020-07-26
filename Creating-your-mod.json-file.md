@@ -14,7 +14,7 @@ If you have followed the information in [Basic ModLoading Setup](https://github.
 }
 ```
 
-The following are the keys that the mod.json can contain and what they are used for in QModManager:
+## The following are the keys that the mod.json can contain and what they are used for in QModManager:
 ---
 
 - `Id`: Your unique mod id. Can only contain alphanumeric characters and underscores.  
