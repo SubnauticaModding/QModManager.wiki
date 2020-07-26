@@ -2,11 +2,11 @@ Knowing you can add dependencies and load order preferences to your [mod.json](h
 
 Without going into detail about the inner workings of how mod load order is handled, here are a few rules that QModManager follows when preparing the final, ordered list of mods to initialized.
 
-## Mods with no dependencies or load order preferences will float to the top of the list
+## Mods with no dependencies or order preferences will load first
 So simple mods that don't need external libraries will be loaded first.  
 And if you happen to forget to list a common dependency, then it is more likely that it will be loaded before the dependency anyways.
 
-## Mods that are dependencies will always be loaded after mods that depend on them
+## Dependencies will be loaded after mods that depend on them
 This makes anything in the "Dependencies" or "VersionDepencencies" lists effective a mandatory "LoadBefore".  
 It also means that if you include a Dependency, then you don't also need to include a "LoadBefore" entry.
 
