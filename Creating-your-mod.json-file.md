@@ -1,8 +1,21 @@
-See also [README.md](https://github.com/SubnauticaModding/QModManager/blob/master/README.md)
 
+#### To support your mod for the QMods system, you need to learn how the `mod.json` file works. 
+
+If you have followed the information in [Basic ModLoading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Patching-with-Custom-Attributes-(Basics)), then your `mod.json` file needs to provide the following information at the minimum.
+```JS
+{
+  "Id": "MyMod",
+  "DisplayName": "My Mod",
+  "Author": "My Name",
+  "Version": "1.0",
+  "Enable": true,
+  "Game": "Subnautica",
+  "AssemblyName": "MyMod.dll"
+}
+```
+
+The following are the keys that the mod.json can contain and what they are used for in QModManager:
 ---
-
-#### To support your mod for the QMods system, you need to learn how the `mod.json` file works. It contains informations about a mod, and it can have the folling keys:
 
 - `Id`: Your unique mod id. Can only contain alphanumeric characters and underscores.  
 _(required)_  
@@ -61,6 +74,7 @@ _(required)_
 Type: `string`  
 Example: `"BestMod.dll"`
 
+
 - `EntryMethod`: The method which is called to load the mod. The method must be public, static, and have no parameters.  
 _(required)_  
 Type: `string`  
@@ -68,7 +82,7 @@ Example: `"BestMod.QMod.Patch"`
 **Note: This is not longer required.**   
 See the new [wiki](https://github.com/SubnauticaModding/QModManager/wiki) for details on how you can identify your patching method without setting it in the manifest file.
 
-#### The final result would look something like this:
+#### The final result with all of it would look something like this:
 
 ```json
 {
@@ -86,7 +100,7 @@ See the new [wiki](https://github.com/SubnauticaModding/QModManager/wiki) for de
   "Enable": true,
   "Game": "Subnautica",
   "AssemblyName": "BestMod.dll",
-  "EntryMethod": "BestMod.QMod.Patch"
+  "EntryMethod": "BestMod.QMod.Patch"  <------ NO LONGER RELEVANT!
 }
 ```
 
