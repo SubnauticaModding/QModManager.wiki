@@ -2,45 +2,6 @@ See also [README.md](https://github.com/SubnauticaModding/QModManager/blob/maste
 
 ---
 
-Your mod must define at least one "patching" method.  
-These are the methods that QModManager will invoke to get your mod running when the game loads.
-
-These methods should preferably be part of a static class.  
-**Patching methods must not have parameters**.
-**The main patching class must be in a namespace**.
-
-These patching methods are where you will make your calls to [SMLHelper](https://nexusmods.com/subnautica/mods/113) or patch methods using [Harmony](https://github.com/pardeike/Harmony), or any other set up your mod might require.
-
-The patch method and the build DLL file name will be specified in the `mod.json` file.
-
-Example:
-
-`Mod.cs`
-```cs
-using Harmony;
-
-namespace MyNamespace
-{
-    class MyClass
-    {
-        static void PatchMethod()
-        {
-            HarmonyInstance.Create("AwesomeMod").PatchAll();
-        }
-    }
-}
-```
-
-`mod.json`
-```
-{
-  ...
-  "AssemblyName": "MyMod.dll",
-  "EntryMethod": "MyNamespace.MyClass.PatchMethod",
-  ...
-}
-```
-
 #### To support your mod for the QMods system, you need to learn how the `mod.json` file works. It contains informations about a mod, and it can have the folling keys:
 
 - `Id`: Your unique mod id. Can only contain alphanumeric characters and underscores.  
