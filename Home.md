@@ -5,7 +5,7 @@
 
 _Last updated for version `4.0`_
 
-> # **This wiki has information on the capabilities of QModManager, you will need to know C# and how to use your IDE already.**
+> # **This wiki has information on the capabilities of QModManager, you will need to know C# and how to use your Visual Studio already.**
 
 To get started, reference the dll file `QModInstaller.dll` located in your Game directory, under `BepInEx\plugins\QModManager\QModInstaller.dll`.
 
