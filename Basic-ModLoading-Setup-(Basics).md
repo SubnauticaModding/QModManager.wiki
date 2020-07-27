@@ -9,7 +9,8 @@ The main patching class must be in a namespace.
 To access the Attributes required in your code, your mod will need a DLL reference to `QModInstaller.dll`.  
 The custom attributes can be found under the `QModManager.API.ModLoading` namespace.
 
-To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here to the patch. Your actual initialization method inside this class must be assigned the `[QModPatch]` attribute. This patch method is where you will make your calls to [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) or patch methods using [Harmony 2.0](https://harmony.pardeike.net/), or any other set up your mod might require.
+To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here to the patch. Your actual initialization method inside this class must be assigned the `[QModPatch]` attribute.  
+This patch method is where you will make your calls to [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) or patch methods using [Harmony 2.0](https://harmony.pardeike.net/), or any other set up your mod might require.
 
 
 
