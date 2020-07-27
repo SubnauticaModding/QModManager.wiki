@@ -1,5 +1,5 @@
 ### **_WARNING_** - The following patching features are **not** intended to be used by all mods.  
-Please check your mod against this list of guidelines to see if you should be using these features or if you only need [basic patching](https://github.com/SubnauticaModding/QModManager/wiki/Patching-with-Custom-Attributes-(Basics)).
+Please check your mod against this list of guidelines to see if you should be using these features or if you only need [Basic ModLoading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Basic-ModLoading-Setup-(Basics)).
 
 **Consider using PrePatching or PostPatching only if....**
 - Your mod is a library or API that handles requests from other mods
@@ -23,9 +23,7 @@ Most mods won't be using PrePatch and PostPatch, so you should only need to cons
 
 ### How do I set up `[QModPrePatch]` and `[QModPostPatch]`?
 Just like the `[QModPatch]` attribute, there are two more attributes that you can use `[QModPrePatch]` and `[QModPostPatch]`to decorate any methods inside the class you decorated with `[QModCore]`.  
-> **This cannot be done from the mod.json file.**
 
-This new feature _only_ available via these custom attributes.
 
 See this example
 ```CS
