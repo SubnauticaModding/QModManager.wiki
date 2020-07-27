@@ -21,7 +21,7 @@ The third is the actual _Log_ Method which has the following parameters:
 ```
 Level: This is from the Enum above. Mandatory.  
 string: This is your message you want logged. Optional: (Default = null)  
-Exception: this is where you can pass through an exception to be logged. Optional: (Default = null)  
-bool: this bool is used if you want to display the message in-game on screen. Optional: (Default = false)  
+Exception: You can pass through an exception to be logged. Optional: (Default = null)  
+bool: Used if you want to display the message in-game on screen. Optional: (Default = false)  
 ```
 While Message and Exception are both optional if both are left as null then the logger will return without doing anything.
