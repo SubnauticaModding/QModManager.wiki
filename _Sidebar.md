@@ -11,4 +11,4 @@
 ### [Utilities]  
 * [Critical Menu Messages](https://github.com/SubnauticaModding/QModManager/wiki/Adding-critical-messages-to-the-main-menu-using-QModServices)  
 * [Cross-Mod Utilities](https://github.com/SubnauticaModding/QModManager/wiki/Get-mod-status-info-at-runtime-using-QModServices)  
-* [Logger]()
+* [Logger](https://github.com/SubnauticaModding/QModManager/wiki/Logger)
