@@ -13,7 +13,7 @@ The file `QModInstaller.xml` is also available there and will provide Visual Stu
 The custom attributes that tell QModManager how to load your mod can be found under the `QModManager.API.ModLoading` namespace.
 
 The main patching class (preferably static) must be in a namespace and the main patching method must not have parameters.   
-To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here to the patch. 
+To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here for the patch method. 
 Your actual initialization method inside this class must be assigned the `[QModPatch]` attribute.  
 This patch method is where you will make your calls to [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) or patch methods using [Harmony 2.0](https://harmony.pardeike.net/), or any other set up your mod might require.
 
