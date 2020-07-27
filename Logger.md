@@ -1,6 +1,6 @@
 QModManager has a utility built into it to help mods log relevant errors or even just info that you wish to track in the games own log file and optionally onscreen in-game.
 
-You can access this utility through QModManager.Utility.Logger and there is 3 things you can access.
+You can access this utility through `QModManager.Utility.Logger` and there are 3 things you can access.
 
 First is an Enum for what _Level_ your logging will be showing when your message:
 ```
