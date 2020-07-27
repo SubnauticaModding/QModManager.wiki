@@ -19,9 +19,9 @@ Second is a bool called _DebugLogsEnabled_ which you can use to check if the pla
 
 The third is the actual _Log_ Method which has the following parameters:  
 ```
-Level: This is from the Enum above and is mandatory.  
-string: This is your message you want logged but is optional (Default = null)  
-Exception: this is where you can pass through an exception to be logged and is optional (Default = null)  
-bool: this bool is used if you want to display the message in-game on screen as well as in the log and is optional (Default = false)  
+Level: This is from the Enum above. Mandatory.  
+string: This is your message you want logged. Optional: (Default = null)  
+Exception: this is where you can pass through an exception to be logged. Optional: (Default = null)  
+bool: this bool is used if you want to display the message in-game on screen. Optional: (Default = false)  
 ```
 While Message and Exception are both optional if both are left as null then the logger will return without doing anything.
