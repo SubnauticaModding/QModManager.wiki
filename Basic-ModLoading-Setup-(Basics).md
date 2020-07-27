@@ -1,3 +1,4 @@
+This Information is for Creating a mod using QModManager 4.0 and may not be 100% accurate for other versions.
 
 ### To start some basic information that you will need to create your project:  
 **Type of Project:** Class Library (.NET Framework)  
