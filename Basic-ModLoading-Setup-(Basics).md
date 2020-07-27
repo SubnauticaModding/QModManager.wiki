@@ -1,4 +1,8 @@
 
+### To start some basic information that you will need to create your project:  
+**Type of Project:** Class Library (.NET Framework)  
+**Version of .NET:** .NET Framework 4.0
+
 Your mod must define at least one "patching" method.  
 These are the methods that QModManager will invoke to get your mod running when the game loads.
 
