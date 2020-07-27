@@ -10,4 +10,4 @@
 > [Cross-Mod Utilities](https://github.com/SubnauticaModding/QModManager/wiki/Get-mod-status-info-at-runtime-using-QModServices)  
 
 ### [Advanced]  
-> [Pre and Post Patching](https://github.com/SubnauticaModding/QModManager/wiki/PrePatching-&-PostPatching-with-Custom-Attributes-(Advanced))
+> [Pre and Post Patching](https://github.com/SubnauticaModding/QModManager/wiki/Pre-&-Post-Patching-with-Attributes-(Advanced))
