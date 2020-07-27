@@ -1,7 +1,7 @@
 
 #### To support your mod for the QMods system, you need to learn how the `mod.json` file works. 
 
-If you have followed the information in [Basic ModLoading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Patching-with-Custom-Attributes-(Basics)), then your `mod.json` file needs to provide the following information at the minimum.
+If you have followed the information in [Basic ModLoading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Patching-with-Custom-Attributes-(Basics)), then your `mod.json` file needs to provide the minimum following information.
 ```JS
 {
   "Id": "MyMod",
