@@ -76,10 +76,9 @@ Example: `"BestMod.dll"`
 
 
 - `EntryMethod`: The method which is called to load the mod. The method must be public, static, and have no parameters.  
-_(required)_  
 Type: `string`  
 Example: `"BestMod.QMod.Patch"`  
-**Note: This is not longer required.**   
+**Note: This is no longer required.**   
 See the new [wiki](https://github.com/SubnauticaModding/QModManager/wiki) for details on how you can identify your patching method without setting it in the manifest file.
 
 #### The final result with all of it would look something like this:
