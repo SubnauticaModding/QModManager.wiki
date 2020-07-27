@@ -6,7 +6,7 @@
 > [Dependencies/Ordering](https://github.com/SubnauticaModding/QModManager/wiki/Dependencies-and-Load-Ordering)
 
 ### [Utilities]  
-> [Main Menu Critical Messages](https://github.com/SubnauticaModding/QModManager/wiki/Adding-critical-messages-to-the-main-menu-using-QModServices)  
+> [Critical Menu Messages](https://github.com/SubnauticaModding/QModManager/wiki/Adding-critical-messages-to-the-main-menu-using-QModServices)  
 > [Cross-Mod Utilities](https://github.com/SubnauticaModding/QModManager/wiki/Get-mod-status-info-at-runtime-using-QModServices)  
 
 ### [Advanced]  
