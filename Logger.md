@@ -30,6 +30,6 @@ Simple example
 ```
 using QModManager.Utility;
 ....
-   Logger.Log(Level.Info, "My mod did something");
+Logger.Log(Level.Info, "My mod did something");
 
 ```
