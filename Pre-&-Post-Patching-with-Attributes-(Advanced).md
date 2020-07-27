@@ -9,7 +9,7 @@ Please check this list of guidelines to see if you should be using these feature
 
 If your mod does not qualify with one or more of the above criteria, **do not use this feature**.
 
-### When does PrePatching and PostPatching work when mods?
+### When does PrePatching and PostPatching happen?
 > Remember that mods are sorted _before_ initialization.  
 > So mods that act as libraries for other mods, like _SMLHelper_, will bubble to the bottom of the load order, while mods that have no dependencies will bubble to the top.
 
