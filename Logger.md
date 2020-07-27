@@ -1,4 +1,4 @@
-QModManager has a utility built into it to help mods log relevant errors or even just info that you wish to track that will show up in a formatted manner in the games own log file.
+QModManager has a utility built into it to help mods log relevant errors or even just info that you wish to track in the games own log file and optionally onscreen in-game.
 
 You can access this utility through QModManager.Utility.Logger and there is 3 things you can access.
 
