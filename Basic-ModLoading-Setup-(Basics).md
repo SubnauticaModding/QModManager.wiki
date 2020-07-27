@@ -6,19 +6,19 @@
 Your mod must define at least one "patching" method.  
 These are the methods that QModManager will invoke to get your mod running when the game loads.
 
-These methods should preferably be part of a static class.  
-Patching methods must not have parameters.  
-The main patching class must be in a namespace.  
+To get started, reference the dll file `QModInstaller.dll` located in your Game directory, under `BepInEx\plugins\QModManager\QModInstaller.dll`
+The file `QModInstaller.xml` is also available there and will provide Visual Studio with documentation tooltips for all the methods, classes, and fields provided by QModInstaller. You do not need to reference the XML directly. It is implicitly referenced when you add the dll to your project. 
 
-To access the Attributes required in your code, your mod will need a DLL reference to `QModInstaller.dll`.  
-The custom attributes can be found under the `QModManager.API.ModLoading` namespace.
+The custom attributes that tell QModManager how to load your mod can be found under the `QModManager.API.ModLoading` namespace.
 
-To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here to the patch. Your actual initialization method inside this class must be assigned the `[QModPatch]` attribute.  
+The main patching class (preferably static) must be in a namespace and the main patching method must not have parameters.   
+To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here to the patch. 
+Your actual initialization method inside this class must be assigned the `[QModPatch]` attribute.  
 This patch method is where you will make your calls to [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) or patch methods using [Harmony 2.0](https://harmony.pardeike.net/), or any other set up your mod might require.
 
 
 
-Example follows
+Example:
 ```CS
 // Include this namespace to simplify the code below
 using QModManager.API.ModLoading;
