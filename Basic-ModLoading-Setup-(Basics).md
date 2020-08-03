@@ -16,7 +16,7 @@ The main patching class (preferably static) must be in a namespace and the main 
 To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here for the patch method. 
 Your actual initialization method inside this class must be assigned the `[QModPatch]` attribute.  
 This patch method is where you will make your calls to [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) or patch methods using [Harmony 2.0](https://harmony.pardeike.net/), or any other set up your mod might require.
-
+> **NOTE:** When using Harmony 2, the `0Harmony.dll` assembly can be found at `BepInEx\core\0Harmony.dll`.
 
 
 Example:
