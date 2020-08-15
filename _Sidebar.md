@@ -1,4 +1,4 @@
-## [Home](https://github.com/SubnauticaModding/QModManager/wiki)
+### [Home](https://github.com/SubnauticaModding/QModManager/wiki)
 
 ### Basics
 * [Basic Mod Loading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Basic-ModLoading-Setup-(Basics))  
