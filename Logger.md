@@ -32,5 +32,5 @@ using QModManager.Utility;
 
 //....
 
-Logger.Log(Level.Info, "My mod did something");
+Logger.Log(Logger.Level.Info, "My mod did something");
 ```
