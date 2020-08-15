@@ -83,7 +83,7 @@ See [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)) for details on ho
 
 #### The final result with all of it would look something like this:
 
-```json
+```jsonc
 {
   "Id": "BestMod",
   "DisplayName": "Best Mod",
@@ -99,7 +99,7 @@ See [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)) for details on ho
   "Enable": true,
   "Game": "Subnautica",
   "AssemblyName": "BestMod.dll",
-  "EntryMethod": "BestMod.QMod.Patch"  <------ NO LONGER RELEVANT!
+  "EntryMethod": "BestMod.QMod.Patch" // <--- NO LONGER RELEVANT!
 }
 ```
 
