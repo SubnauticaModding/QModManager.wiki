@@ -3,7 +3,7 @@ QModManager has a utility built into it to help mods log relevant errors or even
 You can access this utility through `QModManager.Utility.Logger` and there are 3 things you can access.
 
 First is an `Enum` for what _Level_ your logging will be showing when your message:
-```
+```cs
 public enum Level
 {
     Debug,
@@ -27,9 +27,10 @@ bool: Used if you want to display the message in-game on screen. Optional: (Defa
 While Message and Exception are both optional if both are left as null then the logger will return without doing anything.
 
 Simple example
-```
+```cs
 using QModManager.Utility;
-....
-Logger.Log(Level.Info, "My mod did something");
 
+//....
+
+Logger.Log(Level.Info, "My mod did something");
 ```
