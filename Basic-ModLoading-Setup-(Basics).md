@@ -12,10 +12,10 @@ The file `QModInstaller.xml` is also available there and will provide Visual Stu
 
 The custom attributes that tell QModManager how to load your mod can be found under the `QModManager.API.ModLoading` namespace.
 
-The main patching class (preferably static) must be in a namespace and the main patching method must not have parameters.   
+The main patching class (which should be static) must be in a namespace and have no parameters.   
 To designate your patching class you will need to assign it the `[QModCore]` attribute which will tell QMM look here for the patch method. 
 Your actual initialization method inside this class must be assigned the `[QModPatch]` attribute.  
-This patch method is where you will make your calls to [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) or patch methods using [Harmony 2.0](https://harmony.pardeike.net/), or any other set up your mod might require.
+This patch method is where you will make your calls to [SMLHelper](https://github.com/SubnauticaModding/SMLHelper/wiki) or patch methods using [Harmony 2.0](https://harmony.pardeike.net/), or any other set up your mod might require. See [Libraries](https://github.com/SubnauticaModding/QModManager/wiki/Libraries) for more information about these tools.
 > **NOTE:** When using Harmony 2, the `0Harmony.dll` assembly can be found at `BepInEx\core\0Harmony.dll`, as opposed to the game's `[game]_Data\Managed` folder as in previous QModManager versions.
 
 Example:
