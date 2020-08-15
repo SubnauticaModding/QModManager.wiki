@@ -1,9 +1,6 @@
- <!--
-@ ID: Home
--->
 ## Welcome to the official wiki for QModManager!
 
-_Last updated for version `4.0`_
+_Last updated for version: `v4.0`_
 
 > # **This wiki has information on the capabilities of QModManager, you will need to know C# and how to use Visual Studio.**
 
