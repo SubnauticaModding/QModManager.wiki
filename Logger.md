@@ -1,4 +1,6 @@
-QModManager has a utility built into it to help mods log relevant errors or even just info that you wish to track in the games own log file and optionally onscreen in-game.
+QModManager has a utility built into it to help mods log relevant errors or even just info that you wish to track in the games own log file and optionally on screen in-game.
+
+**The the log file can be found in the base game folder with the name `qmodmanager_log-Subnautica.txt` or `qmodmanager_log-SubnauticaZero.txt`, depending on the game.**
 
 You can access this utility through `QModManager.Utility.Logger` and there are 3 things you can access.
 
