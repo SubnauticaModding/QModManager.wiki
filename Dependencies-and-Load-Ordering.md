@@ -1,4 +1,4 @@
-Knowing you can add dependencies and load order preferences to your [mod.json](https://github.com/SubnauticaModding/QModManager/wiki/Creating-your-mod.json-file) manifest, you may want to know more about how QModManager will sort all  this.
+Knowing you can add dependencies and load order preferences to your [mod.json](Creating-your-mod.json-file) manifest, you may want to know more about how QModManager will sort all  this.
 
 Without going into detail about the inner workings of how mod load order is handled, here are a few rules that QModManager follows when preparing the final, ordered list of mods to initialized.
 
