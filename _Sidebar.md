@@ -1,7 +1,7 @@
 ## [Home](https://github.com/SubnauticaModding/QModManager/wiki)
 
 ### Basics
-* [Basic ModLoading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Basic-ModLoading-Setup-(Basics))  
+* [Basic Mod Loading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Basic-ModLoading-Setup-(Basics))  
 * [Creating the mod.json file](https://github.com/SubnauticaModding/QModManager/wiki/Creating-your-mod.json-file)  
 * [Dependencies/Ordering](https://github.com/SubnauticaModding/QModManager/wiki/Dependencies-and-Load-Ordering)
 
