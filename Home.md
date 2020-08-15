@@ -2,7 +2,7 @@
 
 _Last updated for version: `v4.0`_
 
-> # **This wiki has information on the capabilities of QModManager, you will need to know C# and how to use Visual Studio.**
+> # **This wiki only has information on the capabilities of QModManager. You will need to know C# and how to use Visual Studio to create a mod.**
 
 ---
 
