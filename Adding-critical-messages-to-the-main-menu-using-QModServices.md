@@ -20,7 +20,7 @@ Example:
 ```CS
 using QModManager.API;
 
-...
+// ...
 
 QModServices.Main.AddCriticalMessage("Something serious has happened !");
 ```
