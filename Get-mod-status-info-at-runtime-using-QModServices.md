@@ -41,7 +41,7 @@ Example
 ```CS
 using QModManager.API;
 
-....
+// ....
 
 var allMods = QModServices.Main.GetAllMods();
 ```
