@@ -1,5 +1,5 @@
 ### **_WARNING_** - The following patching features are **not** intended to be used by all mods.  
-Please check this list of guidelines to see if you should be using these features or if you only need [Basic ModLoading Setup](https://github.com/SubnauticaModding/QModManager/wiki/Basic-ModLoading-Setup-(Basics)).
+Please check this list of guidelines to see if you should be using these features or if you only need [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)).
 
 **Consider using PrePatching or PostPatching only if....**
 - Your mod is a library or API that handles requests from other mods
