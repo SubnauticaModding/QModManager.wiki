@@ -79,7 +79,7 @@ Example: `"BestMod.dll"`
 Type: `string`  
 Example: `"BestMod.QMod.Patch"`  
 **Note: This is no longer required.**   
-See the new [wiki](https://github.com/SubnauticaModding/QModManager/wiki) for details on how you can identify your patching method without setting it in the manifest file.
+See [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)) for details on how you can identify your patching method without setting it in the manifest file.
 
 #### The final result with all of it would look something like this:
 
