@@ -34,6 +34,8 @@ namespace MyMod
         public static void MyInitializationMethod()
         {
             // Add your patching code here
+            Harmony harmony = new Harmony("Your unique mods identifier");
+            harmony.PatchAll();
         }
     }
 }
