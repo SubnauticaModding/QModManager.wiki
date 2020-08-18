@@ -1,13 +1,14 @@
-### **_WARNING_** - The following patching features are **not** intended to be used by all mods.  
+## **_WARNING_** - The following patching features are **not** intended to be used by all mods.  
 Please check this list of guidelines to see if you should be using these features or if you only need [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)).
 
-**Consider using PrePatching or PostPatching only if....**
+#### **Consider using PrePatching or PostPatching only if....**
+```
 - Your mod is a library or API that handles requests from other mods
 - Your mod intercepts or overrides requests from other mods
 - Your mod must wait until other mods have initialized before running its own initialization
 - Your mod must perform some initialization before other mods can start theirs
-
-If your mod does not qualify with one or more of the above criteria, **do not use this feature**.
+```
+If your mod does not qualify with one or more of the above criteria, **_do not_ use this feature**.
 
 ### When does PrePatching and PostPatching happen?
 > Remember that mods are sorted _before_ initialization.  
