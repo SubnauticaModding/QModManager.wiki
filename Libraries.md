@@ -13,3 +13,7 @@
 - [`SMLHelper.dll`](https://github.com/SubnauticaModding/SMLHelper/wiki)
   - Needs to be downloaded from NexusMods (See [Subnautica](https://www.nexusmods.com/subnautica/mods/113) or [Below Zero](https://www.nexusmods.com/subnauticabelowzero/mods/34) Nexus pages)
   - This library can be used to modify various things in the game, such as adding new items. We highly suggest you use it.
+- `Assembly-CSharp.dll`, `Assembly-CSharp-firstpass.dll`, and all the many `Unity` .dll files
+  - You'll find these in `Subnautica_Data\Managed`.
+  - `Assembly-CSharp.dll` contains most of the core game code. You'll only need `Assembly-CSharp-firstpass.dll` occasionally.
+  - And don't forget the many Unity dll files that are the the main core on which the game is built.
