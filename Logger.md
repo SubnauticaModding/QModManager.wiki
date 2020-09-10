@@ -2,7 +2,7 @@ QModManager has a utility built into it to help mods log relevant errors or even
 
 **The log file can be found in the base game folder with the name `qmodmanager_log-Subnautica.txt` or `qmodmanager_log-SubnauticaZero.txt`, depending on the game.**
 
-You can access this utility through `QModManager.Utility.Logger` and there are 3 things you can access.
+You can access this utility through [`QModManager.Utility.Logger`](https://github.com/SubnauticaModding/QModManager/blob/master/QModManager/Utility/Logger.cs) and there are 3 things you can access.
 
 First is an `Enum` for what _Level_ your logging will be showing when your message:
 ```cs
