@@ -39,5 +39,5 @@ using QModManager.Utility;
 
 Logger.Log(Logger.Level.Info, "My mod did something");
 
-Logger.Log(Logger.Level.Info, "Show my mod did something on screen", true);
+Logger.Log(Logger.Level.Debug, "Show my mod did something on screen", true);
 ```
