@@ -1,7 +1,7 @@
 ### [Home](.)
 
 ### Basics
-* [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics))  
+* [Basic Mod Loading Setup](Basic-ModLoading-Setup)  
 * [Creating the mod.json file](Creating-your-mod.json-file)  
 * [Libraries](Libraries)
 * [Dependencies/Ordering](Dependencies-and-Load-Ordering)
