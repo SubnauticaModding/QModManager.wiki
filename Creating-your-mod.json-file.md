@@ -83,7 +83,7 @@ See [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)) for details on ho
 
 #### The final result with all of it would look something like this:
 
-```jsonc
+```JS
 {
   "Id": "BestMod",
   "DisplayName": "Best Mod",
@@ -98,11 +98,15 @@ See [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)) for details on ho
   "LoadAfter": [ "AnotherModID" ],
   "Enable": true,
   "Game": "Subnautica",
-  "AssemblyName": "BestMod.dll",
-  "EntryMethod": "BestMod.QMod.Patch" // <--- NO LONGER RELEVANT!
+  "AssemblyName": "BestMod.dll"
 }
 ```
 
 _Please note that you need to add commas after each value except the last one. If you get a "mod.json deserialization failed" error, check the `mod.json` file on an online json validator._
 
 ___
+
+
+For additional integration with [Version Checker](https://www.nexusmods.com/subnautica/mods/467) and [QMod SAM](https://www.nexusmods.com/subnautica/mods/262), visit the following:
+- [VersionChecker Wiki](https://github.com/tobeyStraitjacket/VersionChecker/wiki)
+- [Nexus ID for mod.json User Guide](https://github.com/ccgould/FCStudios_SubnauticaMods/wiki/Nexus-ID-for-mod.json---User-Guide)
