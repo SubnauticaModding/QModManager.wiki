@@ -47,7 +47,7 @@ _(optional, default to `{}`)_
 Type: `Dictionary<string, string>`  
 Example: `{ "SMLHelper": "2.0", "AnotherVeryImportantMod": "1.2.3" }`  
 **Note that the version you specify here will be treated as the new "minimum required version".**  
-If the dependency mod is out of data, QModManager won't load this one.
+If the dependency mod is out of date, QModManager won't load this one.
 
 - `LoadBefore`: Specify mods that will be loaded after your mod. If a mod in this list isn't found, it is simply ignored.  
 _(optional, defaults to `[]`)_  
