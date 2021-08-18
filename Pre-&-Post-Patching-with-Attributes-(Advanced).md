@@ -12,7 +12,7 @@ If your mod does not qualify with one or more of the above criteria, **_do not_ 
 
 ### When does PrePatching and PostPatching happen?
 > Remember that mods are sorted _before_ initialization.  
-> So mods that act as libraries for other mods, like _SMLHelper_, will bubble to the bottom of the load order, while mods that have no dependencies will bubble to the top.
+> So mods that act as libraries for other mods, like _SMLHelper_, will sink to the bottom of the load order, while mods that have no dependencies will bubble to the top.
 
 After mods are sorted, all **PrePatch** methods are invoked first, followed by all normal **Patch** methods, and then all **PostPatch** methods are invoked last.  
 The order is not changed for this.
