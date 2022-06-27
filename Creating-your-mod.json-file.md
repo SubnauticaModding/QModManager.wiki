@@ -74,6 +74,11 @@ _(required)_
 Type: `string`  
 Example: `"BestMod.dll"`
 
+- `NitroxCompat`: Whether or not this mod should be loaded when Nitrox is present.  
+_(optional, defaults to `false`)_  
+Type: `boolean`  
+Example: `true`  
+**Note: Nitrox compatibility was added in 4.3**
 
 - `EntryMethod`: The method which is called to load the mod. The method must be public, static, and have no parameters.  
 Type: `string`  
@@ -98,7 +103,8 @@ See [Basic Mod Loading Setup](Basic-ModLoading-Setup-(Basics)) for details on ho
   "LoadAfter": [ "AnotherModID" ],
   "Enable": true,
   "Game": "Subnautica",
-  "AssemblyName": "BestMod.dll"
+  "AssemblyName": "BestMod.dll",
+  "NitroxCompat": true
 }
 ```
 
